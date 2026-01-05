@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Details</title>
+    <link rel="stylesheet" href="./styles_page2.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>Dear ang &#128157; </strong>
+                        <p>
+                            I cant say that we have known each other for long, but the time that we spent talking has really
+                             change how I view others, ur the only one I see. This might be cringe but ngl you are the
+                              first and last person i think about when i wake up and gtb. You've got me wrapped around ur stick 
+                               little finger and ive never been happier. If you let me try then i promise you with a kiss on top 
+                              that ill put a big smile on face everyday and more  -Love Sierra❤️
+                        <p> 
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="sweetheart"></div>
+        </div>
+    </div>
+    <script>
+        const envelope = document.querySelector('.envelope-wrapper');
+
+        // Function to toggle the class 'flap' when the envelope is clicked
+        envelope.addEventListener('click', () => {
+            envelope.classList.toggle('flap');
+        });
+
+        // Function to change the page after 10 seconds
+        setTimeout(() => {
+            window.location.href = 'page3.html'; // Replace 'newPage.html' with the URL of the desired page
+        }, 15000); // 10000 milliseconds = 10 seconds
+
+    </script>
+</body>
+
+</html>
